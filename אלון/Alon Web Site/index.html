@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alon A</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Asset&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik+Doodle+Shadow&display=swap" rel="stylesheet">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: #080d16; color: #0ef; font-family: 'Orbitron', sans-serif; padding-bottom: 60px; line-height: 1.6; }
+        .rubik-doodle-shadow-regular {
+        font-family: "Rubik Doodle Shadow", system-ui;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 2.5rem;
+        }
+
+        .main-content-wrapper { width: 100%; max-width: 100%; margin: 0 auto; padding-top: 20px; padding-right: 90px; }
+        .asset-regular { font-family: "Asset", serif; font-weight: 400; font-size: 3.5rem; color: #d0f; text-shadow: 0 0 10px #d0f, 0 0 20px #d0f4; }
+        h1 { padding-top: 15px; text-align: center; }
+        hr { border: none; height: 2px; background: linear-gradient(to right, #0ef, #d0f, transparent); box-shadow: 0 0 5px #0ef; margin-top: 10px; width: 100%; }
+
+        .button-container { margin-top: 30px; display: flex; justify-content: center; gap: 80px; }
+        .button-container a {
+            padding: 10px 80px; background-color: #1a1a2e; border: 2px solid #0ef; color: #0ef; font-size: 1.5rem;
+            cursor: pointer; text-decoration: none; border-radius: 20px; text-align: center; text-shadow: 0 0 5px #0ef; transition: 0.3s ease;
+        }
+        .button-container a:hover { background-color: #0ef; color: #080d16; box-shadow: 0 0 15px rgb(102, 247, 255); transform: translateY(-2px); }
+        h2 { color: rgb(255, 255, 255);}
+
+        .content {
+            display: none;
+            margin: 30px auto;
+            padding: 20px;
+            max-width: 800px;
+            min-height: 566px; 
+            min-width: 1700px;
+            background: #7440bd;
+            background: linear-gradient(171deg,rgba(128, 65, 217, 1) 5%, rgba(199, 87, 134, 1) 50%, rgba(201, 117, 52, 1) 93%);
+            border: 3px solid rgb(255, 255, 255);
+            border-radius: 15px;
+            opacity: 0;
+            transition: opacity .4s ease;
+            text-align: center;
+        }
+
+        .content:target {
+            display: block;
+            opacity: 1;
+        }
+
+        body:not(:has(.content:target)) #home {
+            display: block;
+            opacity: 1;
+        }
+
+        /* --- התוספת החדשה בלבד בשביל התמונות --- */
+        .my-images {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        /* -------------------------------------- */
+
+        .social-sidebar { position: fixed; right: 0; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column;
+                          background-color: rgba(26, 26, 46, 0.8); z-index: 1000; border-left: 1px solid #d0f; width: 80px; }
+        .social-sidebar a { width: 100%; height: 80px; background-size: 50px; background-repeat: no-repeat; background-position: center; transition: 0.3s ease; }
+        .social-sidebar a.yt { background-image: url("images/Youtube_logo.png"); }
+        .social-sidebar a.ig { background-image: url("images/Instagram_icon.png"); }
+        .social-sidebar a.tt { background-image: url("images/tiktok.png"); }
+        .social-sidebar a:hover { background-color: rgba(208, 0, 255, 0.2); box-shadow: 0 0 10px #d0f inset, 0 0 10px #d0f; }
+
+        footer { position: fixed; bottom: 0; width: 100%; background-color: rgba(26, 26, 46, 0.9); padding: 10px 0; box-shadow: 0px -2px 15px rgba(0, 238, 255, 0.3); text-align: center; border-top: 1px solid #0ef; }
+        footer p { font-size: 0.8rem; color: #64faa3; }
+
+        .contact-form { margin: 30px auto 10px; display: flex; flex-direction: column; gap: 15px; text-align: right; width: 60%; }
+        .contact-form label { color: #fff; font-size: 1.1rem; }
+        .contact-form input, .contact-form textarea { padding: 10px; border-radius: 10px; border: 2px solid #fff; background: rgba(0,0,0,0.25); color: #fff; outline: none; }
+        .contact-form button { padding: 12px; margin-top: 10px; background: #1a1a2e; color: #0ef; border: 2px solid #0ef; font-size: 1.2rem; border-radius: 15px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <aside class="social-sidebar">
+        <a href="https://www.youtube.com/@foxgamer6466" class="yt" target="_blank"></a>
+        <a href="https://www.instagram.com/fwba_/#" class="ig" target="_blank"></a>
+        <a href="https://www.tiktok.com/@69b4e" class="tt" target="_blank"></a>
+    </aside>
+
+    <div class="main-content-wrapper">
+        <h1><span class="asset-regular">Alon Adika</span></h1>
+        <hr>
+
+        <div class="button-container">
+            <a href="#home">בית</a>
+            <a href="#about">עליי</a>
+            <a href="#contact">צור קשר</a>
+            <a href="#game">משחק</a>
+        </div>
+
+        <div id="home" class="content">
+            <h2><span class="rubik-doodle-shadow-regular"> בית</span></h2>
+            <p style="font-size: 1.5rem; margin-top:20px;"> ברוכים הבאים לאתר הרשמי שלי!<br>
+            אני אלון עדיקא, נער עם תשוקה לספורט, טכנולוגיה ויצירה דיגיטלית.<br>
+            באתר הזה תוכלו למצוא קצת עליי, ליצור איתי קשר וגם ליהנות ממשחק קטן שאבנה במיוחד לכאן.<br><br>
+            תודה שאתם כאן -תרגישו בבית.</p>
+        </div>
+
+        <div id="about" class="content">
+            <h2><span class="rubik-doodle-shadow-regular">עליי</span></h2>
+            <p style="font-size: 1.4rem; margin-top:20px; line-height: 1.8;"> קוראים לי <strong>אלון עדיקא</strong>, בן 15, מתאמן 3 פעמים בשבוע בחדר כושר ושוחה 1–2 פעמים בשבוע /מרחקים של 1.2–2 ק״מ. אני אוהב אתגרים, שיפור עצמי ומקפיד על תזונה וספורט בשביל להישאר בריא וחזק.<br>
+            אני גם לומד ערבית ספרותית ומדוברת, בונה אתרים ב־HTML ו ־CSS, ומשקיע בעיצוב, טכנולוגיה, משחקי מחשב ויצירת תוכן. אני מתעניין בעולם הדיגיטלי וממשיך לשפר את הכישורים שלי כל הזמן.<br>
+            מוזמנים להכיר, לצפות, לשחק, וליצור קשר - האתר הזה הוא המקום שלי לשתף את מה שאני אוהב.</p>
+            
+            <div class="my-images">
+                <img src="images/jetski mate.jpg" height="300" width="460">
+                <img src="images/arenab.jpg" height="300" width="460"> </div>
+        </div>
+
+        <div id="contact" class="content">
+            <h2><span class="rubik-doodle-shadow-regular">צור קשר</span></h2>
+            <form class="contact-form">
+                <label>שם מלא:</label>
+                <input type="text" placeholder="השם שלך" required>
+                <label>אימייל:</label>
+                <input type="email" placeholder="example@gmail.com" required>
+                <label>הודעה:</label>
+                <textarea placeholder="ההודעה שלך..." required></textarea>
+                <button type="submit">שלח</button>
+            </form>
+        </div>
+
+        <div id="game" class="content">
+            <h2><span class="rubik-doodle-shadow-regular">משחק</span></h2>
+            <img src="images/coming-soon.png" height="400" width="1000">
+        </div>
+    </div>
+
+    <footer>
+        <p>Alon Adika 2025 כל הזכויות שמורות &copy;</p>
+    </footer>
+
+</body>
+</html>
